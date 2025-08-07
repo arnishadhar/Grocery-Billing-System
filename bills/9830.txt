@@ -1,0 +1,17 @@
+		    GreenGrove Mart
+ Bill Number : 9830
+ Customer Name: sheril
+ Phone Number : 65789453672
+ Customer Email : st@gmail.com
+ ================================================
+ Products		QTY		Price
+ ================================================
+ Raspberry		1		160.00
+ Scrub Pad		1		25.00
+ Dishwash Liquid		1		45.00
+
+ ================================================
+ Sub Amount:				Rs.230.00
+ Tax Amount:				Rs.11.50
+ Total Amount:				Rs.241.50
+ ================================================

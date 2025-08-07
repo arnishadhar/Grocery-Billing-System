@@ -1,0 +1,15 @@
+		    GreenGrove Mart
+ Bill Number : 7767
+ Customer Name: kavya
+ Phone Number : 789653478
+ Customer Email : k@gmail.com
+ ================================================
+ Products		QTY		Price
+ ================================================
+ Mango		2		200.00
+
+ ================================================
+ Sub Amount:				Rs.200.00
+ Tax Amount:				Rs.10.00
+ Total Amount:				Rs.210.00
+ ================================================

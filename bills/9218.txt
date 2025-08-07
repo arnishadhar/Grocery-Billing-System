@@ -1,0 +1,16 @@
+		    GreenGrove Mart
+ Bill Number : 9218
+ Customer Name: Mim
+ Phone Number : 6375689432
+ Customer Email : m@gmail.com
+ ================================================
+ Products		QTY		Price
+ ================================================
+ Blueberry		4		720.00
+ Garlic Butter		5		300.00
+
+ ================================================
+ Sub Amount:				Rs.1020.00
+ Tax Amount:				Rs.51.00
+ Total Amount:				Rs.1071.00
+ ================================================

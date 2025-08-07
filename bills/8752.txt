@@ -1,0 +1,16 @@
+		    GreenGrove Mart
+ Bill Number : 8752
+ Customer Name: arnisha
+ Phone Number : 7980854187
+ Customer Email : arnishadhar424@gmail.com
+ ================================================
+ Products		QTY		Price
+ ================================================
+ Tomato		1		30.00
+ Processed		12		1020.00
+
+ ================================================
+ Sub Amount:				Rs.1050.00
+ Tax Amount:				Rs.52.50
+ Total Amount:				Rs.1102.50
+ ================================================
